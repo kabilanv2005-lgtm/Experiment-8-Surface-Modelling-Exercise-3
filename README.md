@@ -36,8 +36,8 @@ RESULT:
 The given surface model was completed.`
 
 IMAGE:
+<img width="1600" height="900" alt="EX 8" src="https://github.com/user-attachments/assets/4d21ca73-8444-47ac-9ed2-ab13cbe99598" />
 
-<img width="1600" height="899" alt="WhatsApp Image 2026-12-10 at 4 06 38 PM" src="https://github.com/user-attachments/assets/72fb92a4-e65d-4d3d-82f5-c87cbcee5b4c" />
 
 
 FILE:
